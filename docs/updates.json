@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "url": "https://github.com/marcmayol/vr180-releases/releases/download/v0.1.0/vr180-v0.1.0.apk",
+  "sha256": "911e4f6a16029cb4cec455345bceaf0f395459de1ac98dd1d981bdbf1d85d2b0",
+  "notas": "Primera versión: explorador, reproducción VR180, 360 y cine, manejo con botón o mirada, ajustes de visión y QR del visor.",
+  "check_horas": 24
+}
