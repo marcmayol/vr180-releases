@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "url": "https://github.com/marcmayol/vr180-releases/releases/download/v0.1.0/vr180-v0.1.0.apk",
-  "sha256": "911e4f6a16029cb4cec455345bceaf0f395459de1ac98dd1d981bdbf1d85d2b0",
-  "notas": "Primera versión: explorador, reproducción VR180, 360 y cine, manejo con botón o mirada, ajustes de visión y QR del visor.",
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "url": "https://github.com/marcmayol/vr180-releases/releases/download/v0.2.0/vr180-v0.2.0.apk",
+  "sha256": "db65b843d4528362bb9e93150f1cf7542f3d4408e199fcc38cd5788ee2bd05ab",
+  "notas": "Carpetas de la biblioteca desde el engranaje de la pantalla: añadir, quitar, ver las ocultas o volver a Movies/VR180. Engranaje de Ajustes también en el explorador y en los controles del vídeo.",
   "check_horas": 24
 }
